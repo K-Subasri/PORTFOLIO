@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      @keyframes shimmer { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+      @keyframes slideRight { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+      .shimmer { animation: shimmer 2s ease-in-out infinite; }
+      .slide { animation: slideRight 3s ease-in-out infinite; }
+    </style>
+    <linearGradient id="grad-voting" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow-voting" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#grad-voting)"/>
+  
+  <!-- Animated Background -->
+  <defs>
+    <pattern id="wave" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M0,50 Q25,40 50,50 T100,50" stroke="#fff" stroke-width="0.5" fill="none" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#wave)"/>
+  
+  <!-- Glow Elements -->
+  <circle cx="120" cy="120" r="80" fill="url(#glow-voting)"/>
+  <circle cx="680" cy="480" r="120" fill="url(#glow-voting)" style="opacity: 0.6;"/>
+  
+  <!-- Main Card -->
+  <rect x="130" y="70" width="540" height="500" rx="26" fill="#fff" opacity="0.98" filter="drop-shadow(0 20px 45px rgba(0,0,0,0.12))"/>
+  
+  <!-- Top Accent -->
+  <rect x="130" y="70" width="540" height="12" rx="26" fill="url(#grad-voting)"/>
+  
+  <!-- Ballot Box Central -->
+  <g transform="translate(400, 260)">
+    <!-- Box Container -->
+    <rect x="-110" y="-70" width="220" height="140" rx="14" fill="#f0f9ff" stroke="#00d4ff" stroke-width="3" opacity="0.95"/>
+    
+    <!-- Slot Opening -->
+    <rect x="-90" y="-85" width="180" height="25" rx="8" fill="#2d3748" stroke="#0099ff" stroke-width="2"/>
+    <text x="0" y="-68" font-family="'Segoe UI', sans-serif" font-size="11" fill="#0099ff" text-anchor="middle" font-weight="bold">INSERT BALLOT</text>
+    
+    <!-- Animated Ballot Paper -->
+    <g class="slide">
+      <rect x="-75" y="-95" width="150" height="55" rx="5" fill="#fff" stroke="#4facfe" stroke-width="2.5" opacity="0.9"/>
+      <line x1="-70" y1="-85" x2="70" y2="-85" stroke="#cbd5e0" stroke-width="1"/>
+      <circle cx="-55" cy="-70" r="6" fill="none" stroke="#48bb78" stroke-width="2"/>
+      <path d="M -47 -68 L -42 -62 L -30 -75" stroke="#48bb78" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-70" r="6" fill="none" stroke="#cbd5e0" stroke-width="2" opacity="0.5"/>
+      <circle cx="55" cy="-70" r="6" fill="none" stroke="#cbd5e0" stroke-width="2" opacity="0.5"/>
+    </g>
+    
+    <!-- Verification Checkmarks -->
+    <g class="shimmer">
+      <path d="M -65 15 L -55 28 L -35 5" stroke="#48bb78" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 0 15 L 10 28 L 30 5" stroke="#48bb78" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 65 15 L 75 28 L 95 5" stroke="#48bb78" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- Vote Counter Display -->
+    <g opacity="0.85">
+      <circle cx="-55" cy="65" r="22" fill="#48bb78" opacity="0.2" stroke="#48bb78" stroke-width="2"/>
+      <text x="-55" y="72" font-family="'Segoe UI', monospace" font-size="14" fill="#48bb78" text-anchor="middle" font-weight="bold">42%</text>
+      
+      <circle cx="0" cy="65" r="22" fill="#4299e1" opacity="0.2" stroke="#4299e1" stroke-width="2"/>
+      <text x="0" y="72" font-family="'Segoe UI', monospace" font-size="14" fill="#4299e1" text-anchor="middle" font-weight="bold">35%</text>
+      
+      <circle cx="55" cy="65" r="22" fill="#ed8936" opacity="0.2" stroke="#ed8936" stroke-width="2"/>
+      <text x="55" y="72" font-family="'Segoe UI', monospace" font-size="14" fill="#ed8936" text-anchor="middle" font-weight="bold">23%</text>
+    </g>
+  </g>
+  
+  <!-- Security Lock Icon (Top Right) -->
+  <g transform="translate(680, 170)">
+    <circle cx="0" cy="0" r="48" fill="#fff" opacity="0.9" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.15))"/>
+    <rect x="-16" y="-2" width="32" height="28" rx="4" fill="none" stroke="#4facfe" stroke-width="2.5"/>
+    <path d="M -12 -2 Q -12 -18 0 -18 Q 12 -18 12 -2" fill="none" stroke="#4facfe" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="0" cy="10" r="3.5" fill="#4facfe"/>
+  </g>
+  
+  <!-- Verification Badges -->
+  <g transform="translate(160, 460)">
+    <rect x="0" y="0" width="75" height="36" rx="18" fill="#4facfe" opacity="0.15" stroke="#4facfe" stroke-width="2"/>
+    <text x="37.5" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#4facfe" text-anchor="middle" font-weight="600">Java</text>
+  </g>
+  
+  <g transform="translate(280, 460)">
+    <rect x="0" y="0" width="75" height="36" rx="18" fill="#00f2fe" opacity="0.15" stroke="#00f2fe" stroke-width="2"/>
+    <text x="37.5" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#00f2fe" text-anchor="middle" font-weight="600">Secure</text>
+  </g>
+  
+  <g transform="translate(400, 460)">
+    <rect x="0" y="0" width="75" height="36" rx="18" fill="#0099ff" opacity="0.15" stroke="#0099ff" stroke-width="2"/>
+    <text x="37.5" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#0099ff" text-anchor="middle" font-weight="600">Encrypted</text>
+  </g>
+  
+  <!-- Project Description -->
+  <text x="400" y="510" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#2d3748" text-anchor="middle">Online Voting System</text>
+  <text x="400" y="540" font-family="'Segoe UI', sans-serif" font-size="14" fill="#718096" text-anchor="middle">Secure & transparent digital voting</text>
+  <text x="400" y="565" font-family="'Segoe UI', sans-serif" font-size="12" fill="#a0aec0" text-anchor="middle">End-to-end encryption with real-time result tracking</text>
+</svg>

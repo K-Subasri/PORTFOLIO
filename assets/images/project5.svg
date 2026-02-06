@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="currency-grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fee140;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffa751;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="currency-grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffa751;stop-opacity:1" />
+    </linearGradient>
+    <filter id="currency-shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity="0.2"/>
+    </filter>
+    <filter id="currency-glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#currency-grad1)"/>
+  
+  <!-- Exchange Container -->
+  <rect x="250" y="180" width="300" height="260" rx="15" fill="#fff" opacity="0.95"/>
+  
+  <!-- Currency From Box -->
+  <rect x="280" y="220" width="240" height="70" rx="8" fill="#f7fafc" stroke="#cbd5e0" stroke-width="2"/>
+  <text x="300" y="245" font-family="Arial, sans-serif" font-size="14" fill="#718096" font-weight="600">FROM</text>
+  <text x="300" y="275" font-family="Arial, sans-serif" font-size="28" fill="#2d3748" font-weight="bold">USD $100</text>
+  
+  <!-- Exchange Arrow -->
+  <circle cx="400" cy="325" r="25" fill="#48bb78"/>
+  <path d="M 400 312 L 400 338 M 390 328 L 400 338 L 410 328" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Currency To Box -->
+  <rect x="280" y="350" width="240" height="70" rx="8" fill="#f7fafc" stroke="#cbd5e0" stroke-width="2"/>
+  <text x="300" y="375" font-family="Arial, sans-serif" font-size="14" fill="#718096" font-weight="600">TO</text>
+  <text x="300" y="405" font-family="Arial, sans-serif" font-size="28" fill="#2d3748" font-weight="bold">EUR €85.50</text>
+  
+  <!-- Graph/Chart Icon -->
+  <g transform="translate(600, 200)">
+    <rect x="0" y="60" width="15" height="40" rx="2" fill="#fff" opacity="0.9"/>
+    <rect x="25" y="35" width="15" height="65" rx="2" fill="#fff" opacity="0.9"/>
+    <rect x="50" y="20" width="15" height="80" rx="2" fill="#fff" opacity="0.9"/>
+    <rect x="75" y="45" width="15" height="55" rx="2" fill="#fff" opacity="0.9"/>
+    
+    <!-- Trend Line -->
+    <path d="M 7 70 L 32 45 L 57 30 L 82 55" stroke="#48bb78" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="7" cy="70" r="4" fill="#48bb78"/>
+    <circle cx="32" cy="45" r="4" fill="#48bb78"/>
+    <circle cx="57" cy="30" r="4" fill="#48bb78"/>
+    <circle cx="82" cy="55" r="4" fill="#48bb78"/>
+  </g>
+  
+  <!-- Currency Symbols -->
+  <g opacity="0.7">
+    <circle cx="120" cy="250" r="30" fill="#fff"/>
+    <text x="120" y="262" font-family="Arial, sans-serif" font-size="24" fill="#fa709a" text-anchor="middle" font-weight="bold">$</text>
+    
+    <circle cx="680" cy="380" r="30" fill="#fff"/>
+    <text x="680" y="392" font-family="Arial, sans-serif" font-size="24" fill="#fa709a" text-anchor="middle" font-weight="bold">€</text>
+    
+    <circle cx="150" cy="450" r="25" fill="#fff"/>
+    <text x="150" y="460" font-family="Arial, sans-serif" font-size="20" fill="#fa709a" text-anchor="middle" font-weight="bold">£</text>
+    
+    <circle cx="100" cy="150" r="25" fill="#fff"/>
+    <text x="100" y="160" font-family="Arial, sans-serif" font-size="20" fill="#fa709a" text-anchor="middle" font-weight="bold">¥</text>
+  </g>
+  
+  <!-- AI/ML Brain Icon -->
+  <circle cx="150" cy="350" r="35" fill="#fff" opacity="0.9"/>
+  <path d="M 135 340 Q 145 335 150 340 Q 155 335 165 340 M 135 350 Q 145 345 150 350 Q 155 345 165 350 M 135 360 Q 145 355 150 360 Q 155 355 165 360" stroke="#fa709a" stroke-width="2" fill="none"/>
+  <circle cx="142" cy="345" r="2" fill="#fa709a"/>
+  <circle cx="158" cy="345" r="2" fill="#fa709a"/>
+  
+  <!-- Title -->
+  <text x="400" y="510" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">Currency Converter</text>
+  <text x="400" y="545" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">with Forecast Engine</text>
+  <text x="400" y="575" font-family="Arial, sans-serif" font-size="16" fill="#fff" text-anchor="middle" opacity="0.9">JavaScript | ML | API | Real-time Data</text>
+</svg>

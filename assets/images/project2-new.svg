@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      @keyframes scan { 0% { transform: translateY(-100px); } 100% { transform: translateY(100px); } }
+      @keyframes rotate { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      .scan { animation: scan 2s ease-in-out infinite; }
+      .rotate { animation: rotate 8s linear infinite; }
+    </style>
+    <linearGradient id="grad-pos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f5576c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fa9e7d;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow-pos" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#grad-pos)"/>
+  
+  <!-- Background Pattern -->
+  <defs>
+    <pattern id="dots-pos" width="50" height="50" patternUnits="userSpaceOnUse">
+      <circle cx="25" cy="25" r="2" fill="#fff" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#dots-pos)"/>
+  
+  <!-- Glow Circles -->
+  <circle cx="150" cy="150" r="70" fill="url(#glow-pos)"/>
+  <circle cx="650" cy="450" r="100" fill="url(#glow-pos)" style="opacity: 0.6;"/>
+  
+  <!-- Main Card -->
+  <rect x="120" y="60" width="560" height="520" rx="28" fill="#fff" opacity="0.97" filter="drop-shadow(0 25px 50px rgba(0,0,0,0.15))"/>
+  
+  <!-- Accent Bar -->
+  <rect x="120" y="60" width="560" height="14" rx="28" fill="url(#grad-pos)"/>
+  
+  <!-- POS Terminal Display -->
+  <g transform="translate(400, 240)">
+    <!-- Terminal Body -->
+    <rect x="-120" y="-80" width="240" height="140" rx="12" fill="#1a202c" stroke="#ff6b6b" stroke-width="2.5"/>
+    
+    <!-- Screen -->
+    <rect x="-110" y="-70" width="220" height="120" rx="8" fill="#0f172a"/>
+    
+    <!-- Display Content -->
+    <text x="0" y="-35" font-family="'Courier New', monospace" font-size="18" fill="#00ff88" text-anchor="middle" font-weight="bold">● TRANSACTION</text>
+    <text x="0" y="-10" font-family="'Courier New', monospace" font-size="32" fill="#ff6b6b" text-anchor="middle" font-weight="bold">$99.99</text>
+    <line x1="-110" y1="10" x2="110" y2="10" stroke="#ff6b6b" stroke-width="1" opacity="0.5"/>
+    <text x="-100" y="30" font-family="'Courier New', monospace" font-size="11" fill="#cbd5e0">Items: 5</text>
+    <text x="0" y="30" font-family="'Courier New', monospace" font-size="11" fill="#cbd5e0" text-anchor="middle">Tax: $8.50</text>
+    <text x="100" y="30" font-family="'Courier New', monospace" font-size="11" fill="#cbd5e0" text-anchor="end">Disc: -$5</text>
+    
+    <!-- Buttons -->
+    <g>
+      <rect x="-110" y="50" width="45" height="40" rx="6" fill="#48bb78" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.2))"/>
+      <text x="-87.5" y="75" font-family="'Segoe UI', sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">PAY</text>
+      
+      <rect x="-55" y="50" width="45" height="40" rx="6" fill="#4299e1" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.2))"/>
+      <text x="-32.5" y="75" font-family="'Segoe UI', sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">QTY</text>
+      
+      <rect x="0" y="50" width="45" height="40" rx="6" fill="#ed8936" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.2))"/>
+      <text x="22.5" y="75" font-family="'Segoe UI', sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">DISC</text>
+      
+      <rect x="55" y="50" width="45" height="40" rx="6" fill="#9f7aea" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.2))"/>
+      <text x="77.5" y="75" font-family="'Segoe UI', sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">VOID</text>
+    </g>
+  </g>
+  
+  <!-- Barcode Scanner -->
+  <g transform="translate(400, 420)">
+    <rect x="-130" y="-25" width="260" height="50" rx="8" fill="#f7fafc" stroke="#cbd5e0" stroke-width="2"/>
+    
+    <!-- Barcode Simulation -->
+    <g opacity="0.7">
+      <rect x="-120" y="-15" width="4" height="30" fill="#1a202c"/>
+      <rect x="-110" y="-15" width="2" height="30" fill="#1a202c"/>
+      <rect x="-103" y="-15" width="6" height="30" fill="#1a202c"/>
+      <rect x="-92" y="-15" width="3" height="30" fill="#1a202c"/>
+      <rect x="-84" y="-15" width="5" height="30" fill="#1a202c"/>
+      <rect x="-75" y="-15" width="2" height="30" fill="#1a202c"/>
+      <rect x="-68" y="-15" width="4" height="30" fill="#1a202c"/>
+      <rect x="-58" y="-15" width="7" height="30" fill="#1a202c"/>
+      <rect x="-46" y="-15" width="3" height="30" fill="#1a202c"/>
+      <rect x="-35" y="-15" width="5" height="30" fill="#1a202c"/>
+      <rect x="-25" y="-15" width="4" height="30" fill="#1a202c"/>
+      <rect x="-16" y="-15" width="2" height="30" fill="#1a202c"/>
+      <rect x="-8" y="-15" width="6" height="30" fill="#1a202c"/>
+    </g>
+    <text x="50" y="8" font-family="'Courier New', monospace" font-size="12" fill="#2d3748" font-weight="bold">SKU#001248</text>
+  </g>
+  
+  <!-- Shopping Cart Icon -->
+  <g transform="translate(680, 160)" class="rotate">
+    <circle cx="0" cy="0" r="45" fill="#fff" opacity="0.9" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.15))"/>
+    <path d="M -12 -8 L -8 10 L 12 10 L 15 -8 Z" fill="none" stroke="#f5576c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-6" cy="15" r="2.5" fill="#f5576c"/>
+    <circle cx="10" cy="15" r="2.5" fill="#f5576c"/>
+    <path d="M -12 -8 L -16 -13" stroke="#f5576c" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Tech Badges -->
+  <g transform="translate(180, 470)">
+    <rect x="0" y="0" width="65" height="34" rx="17" fill="#f5576c" opacity="0.15" stroke="#f5576c" stroke-width="2"/>
+    <text x="32.5" y="23" font-family="'Segoe UI', sans-serif" font-size="12" fill="#f5576c" text-anchor="middle" font-weight="600">MySQL</text>
+  </g>
+  
+  <g transform="translate(280, 470)">
+    <rect x="0" y="0" width="65" height="34" rx="17" fill="#fa9e7d" opacity="0.15" stroke="#fa9e7d" stroke-width="2"/>
+    <text x="32.5" y="23" font-family="'Segoe UI', sans-serif" font-size="12" fill="#fa9e7d" text-anchor="middle" font-weight="600">PHP</text>
+  </g>
+  
+  <g transform="translate(380, 470)">
+    <rect x="0" y="0" width="65" height="34" rx="17" fill="#f093fb" opacity="0.15" stroke="#f093fb" stroke-width="2"/>
+    <text x="32.5" y="23" font-family="'Segoe UI', sans-serif" font-size="12" fill="#f093fb" text-anchor="middle" font-weight="600">Database</text>
+  </g>
+  
+  <!-- Project Info -->
+  <text x="400" y="500" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#2d3748" text-anchor="middle">Retail POS System</text>
+  <text x="400" y="530" font-family="'Segoe UI', sans-serif" font-size="14" fill="#718096" text-anchor="middle">Complete sales & inventory management</text>
+  <text x="400" y="555" font-family="'Segoe UI', sans-serif" font-size="12" fill="#a0aec0" text-anchor="middle">CRUD operations with real-time inventory tracking</text>
+</svg>

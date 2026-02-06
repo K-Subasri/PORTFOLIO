@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="face-grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5e72e4;stop-opacity:1" />
+      <stop offset="35%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="face-grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#face-grad1)"/>
+  
+  <!-- Animated Background Shapes -->
+  <circle cx="100" cy="100" r="80" fill="#fff" opacity="0.05"/>
+  <circle cx="700" cy="500" r="120" fill="#fff" opacity="0.08"/>
+  <rect x="600" y="50" width="150" height="150" fill="#fff" opacity="0.05" rx="20"/>
+  
+  <!-- Main Card Container -->
+  <rect x="180" y="100" width="440" height="420" rx="20" fill="#fff" opacity="0.95" filter="url(#glow)"/>
+  
+  <!-- Top Accent Bar -->
+  <rect x="180" y="100" width="440" height="8" rx="20" fill="url(#face-grad2)"/>
+  
+  <!-- Face Detection Frame with Enhanced Graphics -->
+  <g transform="translate(400, 280)">
+    <!-- Detection Box Background -->
+    <rect x="-130" y="-80" width="260" height="160" rx="12" fill="none" stroke="url(#face-grad2)" stroke-width="3"/>
+    
+    <!-- Face Circle -->
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#764ba2" stroke-width="2.5" opacity="0.6"/>
+    
+    <!-- Eyes -->
+    <circle cx="-25" cy="-15" r="10" fill="#667eea"/>
+    <circle cx="25" cy="-15" r="10" fill="#667eea"/>
+    <circle cx="-25" cy="-15" r="6" fill="#00f5ff"/>
+    <circle cx="25" cy="-15" r="6" fill="#00f5ff"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -35 -28 Q -25 -32 -15 -28" stroke="#764ba2" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M 15 -28 Q 25 -32 35 -28" stroke="#764ba2" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Nose -->
+    <line x1="0" y1="-8" x2="0" y2="15" stroke="#764ba2" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Mouth -->
+    <path d="M -20 30 Q 0 45 20 30" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Face Contour Lines -->
+    <path d="M -50 -20 Q -55 0 -45 45" stroke="#00f5ff" stroke-width="1.5" fill="none" opacity="0.7"/>
+    <path d="M 50 -20 Q 55 0 45 45" stroke="#00f5ff" stroke-width="1.5" fill="none" opacity="0.7"/>
+    
+    <!-- Detection Points (Keypoints) -->
+    <circle cx="-25" cy="-15" r="4" fill="#00ff88" filter="url(#glow)"/>
+    <circle cx="25" cy="-15" r="4" fill="#00ff88" filter="url(#glow)"/>
+    <circle cx="0" cy="15" r="4" fill="#00ff88" filter="url(#glow)"/>
+    <circle cx="-20" cy="30" r="4" fill="#00ff88" filter="url(#glow)"/>
+    <circle cx="20" cy="30" r="4" fill="#00ff88" filter="url(#glow)"/>
+    <circle cx="-45" cy="0" r="3.5" fill="#ff1493" filter="url(#glow)"/>
+    <circle cx="45" cy="0" r="3.5" fill="#ff1493" filter="url(#glow)"/>
+    
+    <!-- Connection Lines -->
+    <line x1="-25" y1="-15" x2="25" y2="-15" stroke="#00f5ff" stroke-width="1" opacity="0.5"/>
+    <line x1="0" y1="-15" x2="0" y2="15" stroke="#00f5ff" stroke-width="1" opacity="0.5"/>
+  </g>
+  
+  <!-- Camera Icon on Right -->
+  <g transform="translate(650, 150)">
+    <rect x="-20" y="-15" width="40" height="35" rx="6" fill="#fff" stroke="#667eea" stroke-width="2"/>
+    <circle cx="0" cy="5" r="10" fill="none" stroke="#667eea" stroke-width="2"/>
+    <circle cx="0" cy="5" r="6" fill="#667eea" opacity="0.3"/>
+    <rect x="-2" y="-18" width="4" height="6" fill="#667eea"/>
+  </g>
+  
+  <!-- Tech Stack Badges -->
+  <g transform="translate(220, 380)">
+    <rect x="0" y="0" width="60" height="28" rx="14" fill="#667eea" opacity="0.2" stroke="#667eea" stroke-width="1.5"/>
+    <text x="30" y="19" font-family="Arial, sans-serif" font-size="12" fill="#667eea" text-anchor="middle" font-weight="bold">PYTHON</text>
+  </g>
+  
+  <g transform="translate(310, 380)">
+    <rect x="0" y="0" width="60" height="28" rx="14" fill="#764ba2" opacity="0.2" stroke="#764ba2" stroke-width="1.5"/>
+    <text x="30" y="19" font-family="Arial, sans-serif" font-size="12" fill="#764ba2" text-anchor="middle" font-weight="bold">OPENCV</text>
+  </g>
+  
+  <g transform="translate(400, 380)">
+    <rect x="0" y="0" width="60" height="28" rx="14" fill="#00f5ff" opacity="0.2" stroke="#00f5ff" stroke-width="1.5"/>
+    <text x="30" y="19" font-family="Arial, sans-serif" font-size="12" fill="#00f5ff" text-anchor="middle" font-weight="bold">VISION</text>
+  </g>
+  
+  <!-- Project Title -->
+  <text x="400" y="470" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#2d3748" text-anchor="middle">Face Tilt Detection</text>
+  <text x="400" y="495" font-family="Arial, sans-serif" font-size="13" fill="#718096" text-anchor="middle">Hands-free cursor control with AI</text>
+  
+  <!-- Subtle Gradient Overlay at Bottom -->
+  <rect x="180" y="400" width="440" height="120" rx="20" fill="url(#face-grad1)" opacity="0.05"/>
+</svg>

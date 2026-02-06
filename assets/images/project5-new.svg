@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      @keyframes flicker { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+      @keyframes rise { 0% { transform: translateY(0); } 100% { transform: translateY(-20px); } }
+      .flicker { animation: flicker 1.5s ease-in-out infinite; }
+      .rise { animation: rise 2s ease-in-out infinite; }
+    </style>
+    <linearGradient id="grad-currency" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fee140;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffa751;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow-currency" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#grad-currency)"/>
+  
+  <!-- Particle Background -->
+  <circle cx="80" cy="80" r="4" fill="#fff" opacity="0.3"/>
+  <circle cx="720" cy="100" r="3" fill="#fff" opacity="0.2"/>
+  <circle cx="150" cy="450" r="3.5" fill="#fff" opacity="0.25"/>
+  <circle cx="700" cy="500" r="4" fill="#fff" opacity="0.2"/>
+  <circle cx="400" cy="100" r="2.5" fill="#fff" opacity="0.15"/>
+  
+  <!-- Glow Elements -->
+  <circle cx="120" cy="100" r="85" fill="url(#glow-currency)"/>
+  <circle cx="680" cy="480" r="130" fill="url(#glow-currency)" style="opacity: 0.6;"/>
+  
+  <!-- Main Card -->
+  <rect x="100" y="40" width="600" height="540" rx="32" fill="#fff" opacity="0.99" filter="drop-shadow(0 25px 55px rgba(0,0,0,0.16))"/>
+  
+  <!-- Accent Strip -->
+  <rect x="100" y="40" width="600" height="15" rx="32" fill="url(#grad-currency)"/>
+  
+  <!-- Currency Exchange Interface -->
+  <g transform="translate(400, 210)">
+    <!-- FROM Box -->
+    <rect x="-145" y="-60" width="290" height="75" rx="10" fill="#f7fafc" stroke="#fab5c4" stroke-width="2.5" opacity="0.95"/>
+    <text x="-120" y="-40" font-family="'Segoe UI', sans-serif" font-size="12" fill="#fa709a" font-weight="bold">FROM</text>
+    <text x="-120" y="-15" font-family="'Segoe UI', sans-serif" font-size="36" fill="#2d3748" font-weight="700">USD</text>
+    <text x="120" y="-15" font-family="'Segoe UI', sans-serif" font-size="36" fill="#ff6b9d" font-weight="700">$100</text>
+    
+    <!-- Exchange Arrow -->
+    <g class="rise">
+      <circle cx="0" cy="35" r="32" fill="#ffa751" filter="drop-shadow(0 6px 12px rgba(255,107,157,0.3))"/>
+      <path d="M 0 18 L 0 52 M -10 40 L 0 52 L 10 40" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- TO Box -->
+    <rect x="-145" y="60" width="290" height="75" rx="10" fill="#f7fafc" stroke="#ffd89b" stroke-width="2.5" opacity="0.95"/>
+    <text x="-120" y="80" font-family="'Segoe UI', sans-serif" font-size="12" fill="#fee140" font-weight="bold">TO</text>
+    <text x="-120" y="105" font-family="'Segoe UI', sans-serif" font-size="36" fill="#2d3748" font-weight="700">EUR</text>
+    <text x="120" y="105" font-family="'Segoe UI', sans-serif" font-size="36" fill="#ff6b9d" font-weight="700">€85.50</text>
+  </g>
+  
+  <!-- Forecast Chart -->
+  <g transform="translate(630, 170)">
+    <!-- Chart Background -->
+    <rect x="-55" y="-45" width="110" height="100" rx="8" fill="#f7fafc" stroke="#ffc0cb" stroke-width="2" opacity="0.85"/>
+    
+    <!-- Chart Bars with Gradient -->
+    <g opacity="0.85">
+      <rect x="-45" y="10" width="14" height="40" rx="2" fill="#fa709a"/>
+      <rect x="-25" y="-5" width="14" height="55" rx="2" fill="#fee140"/>
+      <rect x="-5" y="-25" width="14" height="75" rx="2" fill="#ffa751"/>
+      <rect x="15" y="-10" width="14" height="60" rx="2" fill="#ff6b9d"/>
+      <rect x="35" y="5" width="14" height="45" rx="2" fill="#ffc0cb"/>
+    </g>
+    
+    <!-- Trend Line -->
+    <path d="M -38 20 L -18 -2 L 2 -30 L 22 -8 L 42 15" stroke="#ff1493" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="drop-shadow(0 2px 4px rgba(255,20,147,0.3))"/>
+    
+    <!-- Data Points -->
+    <circle cx="-38" cy="20" r="4" fill="#ff1493" class="flicker"/>
+    <circle cx="-18" cy="-2" r="4" fill="#ff1493" class="flicker"/>
+    <circle cx="2" cy="-30" r="4" fill="#ff1493" class="flicker"/>
+    <circle cx="22" cy="-8" r="4" fill="#ff1493" class="flicker"/>
+    <circle cx="42" cy="15" r="4" fill="#ff1493" class="flicker"/>
+  </g>
+  
+  <!-- Currency Symbol Floaters -->
+  <g transform="translate(140, 290)">
+    <circle cx="0" cy="0" r="44" fill="#fff" opacity="0.9" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.15))"/>
+    <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="38" fill="#fa709a" text-anchor="middle" font-weight="700">$</text>
+  </g>
+  
+  <g transform="translate(660, 380)">
+    <circle cx="0" cy="0" r="44" fill="#fff" opacity="0.9" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.15))"/>
+    <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="38" fill="#fee140" text-anchor="middle" font-weight="700">€</text>
+  </g>
+  
+  <!-- AI Neural Network Icon -->
+  <g transform="translate(160, 430)" class="flicker">
+    <circle cx="0" cy="0" r="42" fill="#fff" opacity="0.9" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.12))"/>
+    <!-- Nodes -->
+    <circle cx="-10" cy="-10" r="5" fill="#ffa751" opacity="0.8"/>
+    <circle cx="10" cy="-10" r="5" fill="#ffa751" opacity="0.8"/>
+    <circle cx="-12" cy="8" r="5" fill="#fee140" opacity="0.8"/>
+    <circle cx="0" cy="12" r="5" fill="#fee140" opacity="0.8"/>
+    <circle cx="12" cy="8" r="5" fill="#ffa751" opacity="0.8"/>
+    <!-- Connections -->
+    <line x1="-10" y1="-5" x2="0" y2="7" stroke="#ff6b9d" stroke-width="1.5" opacity="0.5"/>
+    <line x1="10" y1="-5" x2="0" y2="7" stroke="#ff6b9d" stroke-width="1.5" opacity="0.5"/>
+    <line x1="-10" y1="-5" x2="10" y2="-5" stroke="#ff6b9d" stroke-width="1.5" opacity="0.4"/>
+  </g>
+  
+  <!-- Tech Badges -->
+  <g transform="translate(160, 490)">
+    <rect x="0" y="0" width="80" height="36" rx="18" fill="#fa709a" opacity="0.15" stroke="#fa709a" stroke-width="2"/>
+    <text x="40" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#fa709a" text-anchor="middle" font-weight="600">JavaScript</text>
+  </g>
+  
+  <g transform="translate(280, 490)">
+    <rect x="0" y="0" width="80" height="36" rx="18" fill="#fee140" opacity="0.15" stroke="#fee140" stroke-width="2"/>
+    <text x="40" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#fee140" text-anchor="middle" font-weight="600">Forecast</text>
+  </g>
+  
+  <g transform="translate(400, 490)">
+    <rect x="0" y="0" width="80" height="36" rx="18" fill="#ffa751" opacity="0.15" stroke="#ffa751" stroke-width="2"/>
+    <text x="40" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#ffa751" text-anchor="middle" font-weight="600">ML Engine</text>
+  </g>
+  
+  <!-- Project Details -->
+  <text x="400" y="530" font-family="'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#2d3748" text-anchor="middle">Currency Converter</text>
+  <text x="400" y="556" font-family="'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#2d3748" text-anchor="middle">Forecast Engine</text>
+  <text x="400" y="580" font-family="'Segoe UI', sans-serif" font-size="12" fill="#a0aec0" text-anchor="middle">AI-powered exchange rates with predictive analytics</text>
+</svg>

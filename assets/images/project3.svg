@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="voting-grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="voting-grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="voting-shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity="0.2"/>
+    </filter>
+    <filter id="voting-glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#voting-grad1)"/>
+  
+  <!-- Ballot Box -->
+  <rect x="280" y="220" width="240" height="200" rx="10" fill="#fff" opacity="0.95"/>
+  
+  <!-- Slot -->
+  <rect x="350" y="200" width="100" height="30" rx="5" fill="#2d3748"/>
+  
+  <!-- Ballot Paper -->
+  <rect x="340" y="180" width="120" height="60" rx="3" fill="#fff" stroke="#4facfe" stroke-width="2"/>
+  
+  <!-- Checkmarks on ballot -->
+  <path d="M 360 200 L 370 210 L 390 190" stroke="#48bb78" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="360" cy="220" r="6" fill="none" stroke="#cbd5e0" stroke-width="2"/>
+  
+  <!-- Lock Icon -->
+  <rect x="385" y="350" width="30" height="35" rx="3" fill="#f6ad55"/>
+  <path d="M 392 350 V 340 C 392 332 408 332 408 340 V 350" stroke="#f6ad55" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="400" cy="365" r="4" fill="#fff"/>
+  
+  <!-- Vote Icons Around -->
+  <g opacity="0.8">
+    <circle cx="150" cy="200" r="35" fill="#fff"/>
+    <path d="M 140 200 L 150 210 L 170 190" stroke="#48bb78" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <circle cx="650" cy="250" r="35" fill="#fff"/>
+    <path d="M 640 250 L 650 260 L 670 240" stroke="#48bb78" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <circle cx="200" cy="400" r="35" fill="#fff"/>
+    <path d="M 190 400 L 200 410 L 220 390" stroke="#48bb78" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Security Shield -->
+  <path d="M 680 380 L 680 350 L 700 340 L 720 350 L 720 380 Q 720 410 700 420 Q 680 410 680 380 Z" fill="#fff" opacity="0.9"/>
+  <path d="M 690 380 L 695 385 L 710 370" stroke="#4facfe" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Title -->
+  <text x="400" y="510" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">Online Voting System</text>
+  <text x="400" y="545" font-family="Arial, sans-serif" font-size="18" fill="#fff" text-anchor="middle" opacity="0.9">Java | Security | Cryptography</text>
+</svg>

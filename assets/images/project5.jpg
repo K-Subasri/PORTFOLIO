@@ -1,0 +1,13 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#f0f9ff"/>
+  <rect x="80" y="60" width="440" height="280" fill="white" stroke="#e5e7eb" stroke-width="2" rx="8"/>
+  <rect x="100" y="80" width="200" height="120" fill="#dbeafe" rx="6"/>
+  <rect x="320" y="80" width="180" height="120" fill="#dbeafe" rx="6"/>
+  <rect x="100" y="220" width="400" height="80" fill="#fef3c7" rx="6"/>
+  <circle cx="180" cy="140" r="30" fill="#6366f1" opacity="0.5"/>
+  <rect x="230" y="125" width="50" height="10" fill="#8b5cf6" opacity="0.4" rx="2"/>
+  <rect x="230" y="145" width="40" height="8" fill="#8b5cf6" opacity="0.3" rx="2"/>
+  <text x="300" y="370" font-family="Arial, sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="600">
+    Social Dashboard
+  </text>
+</svg>

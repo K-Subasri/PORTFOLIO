@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
+      .float { animation: float 3s ease-in-out infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+    <linearGradient id="grad-face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow-face" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#grad-face)"/>
+  
+  <!-- Grid Background -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fff" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  
+  <!-- Glow Orbs -->
+  <circle cx="100" cy="100" r="60" fill="url(#glow-face)" class="float"/>
+  <circle cx="700" cy="500" r="80" fill="url(#glow-face)" class="float" style="animation-delay: 0.5s;"/>
+  
+  <!-- Main Card -->
+  <rect x="140" y="80" width="520" height="480" rx="25" fill="#fff" opacity="0.95" filter="drop-shadow(0 20px 40px rgba(0,0,0,0.1))"/>
+  
+  <!-- Top Gradient Bar -->
+  <rect x="140" y="80" width="520" height="12" rx="25" fill="url(#grad-face)"/>
+  
+  <!-- Holographic Face Display -->
+  <g transform="translate(400, 270)" class="float">
+    <!-- Face Display Frame -->
+    <rect x="-140" y="-100" width="280" height="200" rx="15" fill="#f0f9ff" stroke="#667eea" stroke-width="3" opacity="0.9"/>
+    
+    <!-- Scan Lines Effect -->
+    <g opacity="0.3">
+      <line x1="-140" y1="-80" x2="140" y2="-80" stroke="#667eea" stroke-width="1"/>
+      <line x1="-140" y1="-40" x2="140" y2="-40" stroke="#667eea" stroke-width="1"/>
+      <line x1="-140" y1="0" x2="140" y2="0" stroke="#667eea" stroke-width="1"/>
+      <line x1="-140" y1="40" x2="140" y2="40" stroke="#667eea" stroke-width="1"/>
+      <line x1="-140" y1="80" x2="140" y2="80" stroke="#667eea" stroke-width="1"/>
+    </g>
+    
+    <!-- 3D Face Model -->
+    <!-- Face outline -->
+    <ellipse cx="0" cy="0" rx="50" ry="60" fill="none" stroke="#764ba2" stroke-width="2" opacity="0.8"/>
+    
+    <!-- Eyes -->
+    <ellipse cx="-25" cy="-15" rx="12" ry="14" fill="#667eea" opacity="0.7"/>
+    <ellipse cx="25" cy="-15" rx="12" ry="14" fill="#667eea" opacity="0.7"/>
+    <circle cx="-25" cy="-15" r="7" fill="#00f5ff" opacity="0.9" class="pulse"/>
+    <circle cx="25" cy="-15" r="7" fill="#00f5ff" opacity="0.9" class="pulse"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -40 -28 Q -25 -35 -10 -28" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 10 -28 Q 25 -35 40 -28" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Nose -->
+    <path d="M 0 -10 L -3 5 L 0 8 L 3 5 Z" fill="#764ba2" opacity="0.6"/>
+    
+    <!-- Mouth -->
+    <path d="M -20 30 Q 0 45 20 30" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Facial Landmarks (Detection Points) -->
+    <circle cx="-25" cy="-15" r="5" fill="#00ff88" opacity="0" class="pulse" style="animation-delay: 0s;"/>
+    <circle cx="25" cy="-15" r="5" fill="#00ff88" opacity="0" class="pulse" style="animation-delay: 0.3s;"/>
+    <circle cx="0" cy="20" r="5" fill="#ff1493" opacity="0" class="pulse" style="animation-delay: 0.6s;"/>
+    <circle cx="-35" cy="0" r="4" fill="#00f5ff" opacity="0" class="pulse" style="animation-delay: 0.2s;"/>
+    <circle cx="35" cy="0" r="4" fill="#00f5ff" opacity="0" class="pulse" style="animation-delay: 0.5s;"/>
+    
+    <!-- Connection Lines -->
+    <line x1="-25" y1="-15" x2="25" y2="-15" stroke="#00f5ff" stroke-width="1.5" opacity="0.4"/>
+    <line x1="-25" y1="-15" x2="0" y2="20" stroke="#00f5ff" stroke-width="1.5" opacity="0.3"/>
+    <line x1="25" y1="-15" x2="0" y2="20" stroke="#00f5ff" stroke-width="1.5" opacity="0.3"/>
+  </g>
+  
+  <!-- Tech Stack Badges -->
+  <g transform="translate(200, 420)">
+    <rect x="0" y="0" width="70" height="32" rx="16" fill="#667eea" opacity="0.15" stroke="#667eea" stroke-width="2"/>
+    <text x="35" y="22" font-family="'Segoe UI', sans-serif" font-size="13" fill="#667eea" text-anchor="middle" font-weight="600">Python</text>
+  </g>
+  
+  <g transform="translate(310, 420)">
+    <rect x="0" y="0" width="70" height="32" rx="16" fill="#764ba2" opacity="0.15" stroke="#764ba2" stroke-width="2"/>
+    <text x="35" y="22" font-family="'Segoe UI', sans-serif" font-size="13" fill="#764ba2" text-anchor="middle" font-weight="600">OpenCV</text>
+  </g>
+  
+  <g transform="translate(420, 420)">
+    <rect x="0" y="0" width="70" height="32" rx="16" fill="#f093fb" opacity="0.15" stroke="#f093fb" stroke-width="2"/>
+    <text x="35" y="22" font-family="'Segoe UI', sans-serif" font-size="13" fill="#f093fb" text-anchor="middle" font-weight="600">Vision</text>
+  </g>
+  
+  <!-- Project Details -->
+  <text x="400" y="480" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#2d3748" text-anchor="middle">Face Tilt Detection</text>
+  <text x="400" y="510" font-family="'Segoe UI', sans-serif" font-size="14" fill="#718096" text-anchor="middle">AI-powered hands-free cursor control</text>
+  <text x="400" y="535" font-family="'Segoe UI', sans-serif" font-size="12" fill="#a0aec0" text-anchor="middle">Real-time facial landmark detection with adaptive calibration</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="650" cy="150" r="8" fill="#667eea" opacity="0.4"/>
+  <circle cx="180" cy="450" r="6" fill="#764ba2" opacity="0.3"/>
+</svg>

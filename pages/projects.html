@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Projects - Explore my portfolio of work">
+    <title>Projects - Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>Subasri <span>K</span></h2>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">My Projects</h1>
+            <p class="page-subtitle">A showcase of my recent work and accomplishments</p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="all-projects">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <img src="../assets/images/project1.svg" alt="Face Tilt Using OpenCV">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/K-Subasri/FACE-TILT-USING-OPENCV" class="btn-icon" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Face Tilt Using OpenCV</h3>
+                        <p>A face-controlled cursor system that enables hands-free computer interaction. Implemented facial landmark detection to track head and eye movements, mapping them to cursor control. Includes calibration routine for adaptability.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Computer Vision</span>
+                            <span>Facial Recognition</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <img src="../assets/images/project2.svg" alt="Retail POS Sales System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/K-Subasri/Retail-POS-system-" class="btn-icon" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Retail POS Sales System</h3>
+                        <p>A database-driven Point of Sale (POS) system built with MySQL and XAMPP for managing products, inventory, customers, and sales transactions. Designed relational database schema with CRUD operations.</p>
+                        <div class="project-tags">
+                            <span>MySQL</span>
+                            <span>XAMPP</span>
+                            <span>PHP</span>
+                            <span>Database</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <img src="../assets/images/project3.svg" alt="Online Voting System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/K-Subasri/ONLINE-VOTING-SYSTEM" class="btn-icon" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Online Voting System</h3>
+                        <p>Secure and efficient online voting system built with Java. Features user authentication, vote recording, ballot generation, and real-time result tracking. Implements encryption for data security and integrity verification.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Database</span>
+                            <span>Security</span>
+                            <span>Cryptography</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <img src="../assets/images/project4.svg" alt="Smart River Water Administration">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn-icon" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Technology Driven Smart River Water Administration</h3>
+                        <p>IoT-based system for smart river water management in rural communities. Monitors water quality, flow rate, and pollution levels using IoT sensors. Provides real-time alerts and data analytics for sustainable water resource management.</p>
+                        <div class="project-tags">
+                            <span>Blynk</span>
+                            <span>Arduino IDE</span>
+                            <span>IoT</span>
+                            <span>Environmental Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <img src="../assets/images/project5.svg" alt="Currency Convertor with Forecasting Engine">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/K-Subasri/CURRENCY-CONVERTER-WITH-FORECAST-ENGINE" class="btn-icon" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Currency Converter with Forecasting Engine</h3>
+                        <p>Advanced real-time currency conversion platform with integrated forecasting engine. Convert currencies live, simulate offline scenarios, and forecast trends for 7 days with actionable insights. Features multi-source live rates, programmable SMS alerts via Twilio, comprehensive analytics dashboard, and AI-powered 7-day direction forecasting.</p>
+                        <div class="project-features">
+                            <ul style="font-size: 0.85rem; line-height: 1.6; margin: 8px 0;">
+                                <li>✨ <strong>Multi-source live rates</strong> - Blend of premium API and offline simulator</li>
+                                <li>🔔 <strong>Programmable SMS alerts</strong> - Schedule threshold alerts for any currency pair</li>
+                                <li>📊 <strong>Analytics dashboard</strong> - Trend charts, pair leaders, mode mix analysis</li>
+                                <li>🤖 <strong>Forecast engine</strong> - 7-day trend prediction with confidence metrics</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>Live APIs</span>
+                            <span>Twilio Integration</span>
+                            <span>ML Forecasting</span>
+                            <span>Real-time Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Interested in Working Together?</h2>
+            <p>Let's create something amazing together!</p>
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About</h3>
+                    <p>Creating innovative solutions through code and design.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="footer-social">
+                        <a href="https://github.com/K-Subasri" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/subasri20/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.hackerrank.com/profile/subasrikarunani1" target="_blank"><i class="fab fa-hackerrank"></i></a>
+                        <a href="https://leetcode.com/u/subasri20/" target="_blank"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Subasri K. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/projects.js"></script>
+</body>
+</html>
